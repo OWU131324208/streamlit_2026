@@ -33,6 +33,7 @@ quiz = [
         "q": "ザンビーニ・ブラザーズ・リストランテは何を改装して作られた？",
         "choices": ["１．ホテル", "２．船着き場", "３．圧搾所"],
         "answer": "３．圧搾所",
+        "image":https://ayatatsu0314.com/wp-content/uploads/2024/10/c0692caf4fcab6526e8c725e7588aee3-edited.webp
     },
     {
         "q": "アナとエルサのフローズンジャーニーのスポンサー企業は？",
